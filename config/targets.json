@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Example website",
+    "type": "http",
+    "url": "https://example.com"
+  },
+  {
+    "name": "Example HTTPS port",
+    "type": "tcp",
+    "host": "example.com",
+    "port": 443
+  }
+]

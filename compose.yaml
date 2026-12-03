@@ -1,0 +1,13 @@
+services:
+  monitor:
+    build: .
+    restart: unless-stopped
+    environment:
+      MONITOR_INTERVAL_SECONDS: ${MONITOR_INTERVAL_SECONDS:-30}
+      MONITOR_TIMEOUT_SECONDS: ${MONITOR_TIMEOUT_SECONDS:-3}
+    volumes:
+      - ./config/targets.json:/app/config/targets.json:ro
+      - uptime-data:/app/data
+
+volumes:
+  uptime-data:
